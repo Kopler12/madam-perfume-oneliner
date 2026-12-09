@@ -6,6 +6,8 @@ an original 'inspired by' recreation from the public scent notes, with
 ingredients, proportions, maceration steps and a safety note.
 """
 
+# Single-line entry by design: one recipe, one line, nothing else written.
+
 import os
 
 ENTRY = (
